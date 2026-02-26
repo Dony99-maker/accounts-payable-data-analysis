@@ -1,0 +1,6 @@
+Aging_Bucket,Invoices,Total_Invoice,Total_Paid,Total_Outstanding
+Not Overdue,0,0.0,0.0,0.0
+1-30,0,0.0,0.0,0.0
+31-60,0,0.0,0.0,0.0
+61-90,0,0.0,0.0,0.0
+90+,800,2087522.29,1043836.38,1043685.92
